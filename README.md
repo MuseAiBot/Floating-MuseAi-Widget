@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # Floating Muse
 
 <img width="1282" height="693" alt="Screenshot 2026-11-14 193142" src="https://github.com/user-attachments/assets/ae383527-98d3-4b27-877c-68aad216b25a" />
