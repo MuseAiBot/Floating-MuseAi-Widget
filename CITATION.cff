@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Floating-MuseAi-Widget, please cite it as below."
+type: software
+title: Floating-MuseAi-Widget
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Floating Muse - a small Android chat-head overlay that keeps Muse one tap away, plus a static landing page for the project and its community links."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Floating-MuseAi-Widget"
+url: "https://museaibot.github.io/Floating-MuseAi-Widget/"
+license: MIT
+keywords:
+  - android
+  - floating-widget
+  - muse-ai
+  - widget
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
