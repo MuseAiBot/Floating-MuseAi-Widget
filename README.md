@@ -2,7 +2,7 @@
 
 # Floating-MuseAi-Widget
 
-![Floating-MuseAi-Widget](assets/hero.svg)
+
 > Floating Muse - a small Android chat-head overlay that keeps Muse one tap away, plus a static landing page for the project and its community links.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
